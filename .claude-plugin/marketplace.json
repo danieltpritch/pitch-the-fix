@@ -1,0 +1,11 @@
+{
+  "name": "pitch-the-fix",
+  "owner": { "name": "Daniel Pritchett" },
+  "plugins": [
+    {
+      "name": "pitch-the-fix",
+      "source": "./plugins/pitch-the-fix",
+      "description": "Check a growth or lifecycle fix against four tests of pitches that get approved, then rewrite it as a one-page ask."
+    }
+  ]
+}
