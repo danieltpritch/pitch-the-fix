@@ -1,0 +1,7 @@
+{
+  "name": "pitch-the-fix",
+  "version": "1.2.0",
+  "description": "Check a growth or lifecycle fix against four tests of pitches that get approved, then rewrite it as a one-page ask.",
+  "author": { "name": "Daniel Pritchett", "url": "https://www.linkedin.com/in/daniel-pritchett-/" },
+  "license": "MIT"
+}
