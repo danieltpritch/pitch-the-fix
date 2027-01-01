@@ -2,7 +2,7 @@
 
 A Claude skill for lifecycle and growth marketers who find the fix but don't control the resources to ship it.
 
-*Built by [Daniel Pritchett](https://www.linkedin.com/in/daniel-pritchett-/), a lifecycle and retention lead open to SaaS and ecommerce roles. [See my work](https://claude.ai/artifact/Gf5WkFyqEWV5vh3nCE4uDT) or [connect on LinkedIn](https://www.linkedin.com/in/daniel-pritchett-/).*
+*Built by [Daniel Pritchett](https://www.linkedin.com/in/daniel-pritchett-/), a lifecycle and retention lead who likes talking shop. [See my work](https://claude.ai/artifact/Gf5WkFyqEWV5vh3nCE4uDT) or [connect on LinkedIn](https://www.linkedin.com/in/daniel-pritchett-/).*
 
 Give it a fix you want engineering, product or leadership to act on. It checks your pitch against four tests, tells you whether it's likely to ship or stall, and rewrites it as a one-page ask with a baseline and a review plan.
 
@@ -36,7 +36,7 @@ Then ask Claude something like: "Help me pitch moving our signup form above the 
 
 ## About me
 
-I'm Daniel Pritchett, a lifecycle and retention marketing leader who builds his own tools. I'm open to lifecycle and retention leadership roles at SaaS companies.
+I'm Daniel Pritchett, a lifecycle and retention marketing leader who builds his own tools. If you work on lifecycle, retention or growth, I'd like to hear what you're working on.
 
 - **See my work and results:** [my portfolio page](https://claude.ai/artifact/Gf5WkFyqEWV5vh3nCE4uDT)
 - **Get in touch:** [connect with me on LinkedIn](https://www.linkedin.com/in/daniel-pritchett-/)
