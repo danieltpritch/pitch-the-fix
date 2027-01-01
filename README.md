@@ -26,13 +26,18 @@ I built this from my own record as director of engagement at a subscription publ
 /plugin install pitch-the-fix@pitch-the-fix
 ```
 
-**Claude apps:** download `pitch-the-fix.skill` from this repo's releases and upload it in Claude's skills settings.
+**Claude apps:** download `pitch-the-fix.skill` from this repo's [releases](https://github.com/danieltpritch/pitch-the-fix/releases) and upload it in Claude's skills settings.
+
+**Agensi:** also listed free at [agensi.io/skills/pitch-the-fix](https://www.agensi.io/skills/pitch-the-fix).
 
 Then ask Claude something like: "Help me pitch moving our signup form above the fold."
 
 ## About me
 
-I'm Daniel Pritchett, a lifecycle and retention marketing leader. I'm open to lifecycle and retention leadership roles at SaaS companies. [Connect on LinkedIn](https://www.linkedin.com/in/daniel-pritchett-/).
+I'm Daniel Pritchett, a lifecycle and retention marketing leader who builds his own tools. I'm open to lifecycle and retention leadership roles at SaaS companies.
+
+- **See my work and results:** [my portfolio page](https://claude.ai/artifact/Gf5WkFyqEWV5vh3nCE4uDT)
+- **Get in touch:** [connect with me on LinkedIn](https://www.linkedin.com/in/daniel-pritchett-/)
 
 ## License
 
