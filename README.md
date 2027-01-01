@@ -2,6 +2,8 @@
 
 A Claude skill for lifecycle and growth marketers who find the fix but don't control the resources to ship it.
 
+*Built by [Daniel Pritchett](https://www.linkedin.com/in/daniel-pritchett-/), a lifecycle and retention lead open to SaaS and ecommerce roles. [See my work](https://claude.ai/artifact/Gf5WkFyqEWV5vh3nCE4uDT) or [connect on LinkedIn](https://www.linkedin.com/in/daniel-pritchett-/).*
+
 Give it a fix you want engineering, product or leadership to act on. It checks your pitch against four tests, tells you whether it's likely to ship or stall, and rewrites it as a one-page ask with a baseline and a review plan.
 
 ## The four checks
